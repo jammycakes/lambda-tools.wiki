@@ -32,7 +32,8 @@ functions:
   my_function:
     # snip
     test:
-      # Contains the test directory. This will be copied into the package as a new subdirectory
+      # Contains the test directory.
+      # This will be copied into the package as a new subdirectory
       source: tests/hello-world
       # Requirements are specified identically to build requirements.
       requirements:
