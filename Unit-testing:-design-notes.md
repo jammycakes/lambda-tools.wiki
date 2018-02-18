@@ -57,12 +57,12 @@ functions:
 
 ## To do:
 
- [x] Add test configuration section
- [x] Add bundle configuration setting
- [x] Use the specified bundle folder
- [x] Don't delete the bundle folder if we have a test section
- [ ] Create `ltools clean` command to remove the bundle
- [ ] Create `ltools test` command to run the tests
- [ ] Copy the test dependencies into the bundle
- [ ] Deploy to test runner platform (see above)
- [ ] Run the tests
+ - [x] Add test configuration section
+ - [x] Add bundle configuration setting
+ - [x] Use the specified bundle folder
+ - [x] Don't delete the bundle folder if we have a test section
+ - [ ] Create `ltools clean` command to remove the bundle
+ - [ ] Create `ltools test` command to run the tests
+ - [ ] Copy the test dependencies into the bundle
+ - [ ] Deploy to test runner platform (see above)
+ - [ ] Run the tests
