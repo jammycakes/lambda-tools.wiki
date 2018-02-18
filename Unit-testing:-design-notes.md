@@ -47,4 +47,22 @@ functions:
  - Nose2: http://nose2.readthedocs.io/en/latest/
  - py.test: https://docs.pytest.org/en/latest/
  - unittest/unittest2
-      
+
+## Where should we run the tests?
+
+ - Locally, in the same environment as ltools?
+ - Locally, in a new virtualenv?
+ - In a docker container?
+ - On AWS itself, in a separate lambda function?
+
+## To do:
+
+ [x] Add test configuration section
+ [x] Add bundle configuration setting
+ [x] Use the specified bundle folder
+ [x] Don't delete the bundle folder if we have a test section
+ [ ] Create `ltools clean` command to remove the bundle
+ [ ] Create `ltools test` command to run the tests
+ [ ] Copy the test dependencies into the bundle
+ [ ] Deploy to test runner platform (see above)
+ [ ] Run the tests
